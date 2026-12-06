@@ -1,5 +1,15 @@
 ## Read Data
 
+# Find()
+
+```py
+
+for datas in students.find():
+    print(datas)
+```
+
+
+
 ## Method: find_one()
 
 ```py
